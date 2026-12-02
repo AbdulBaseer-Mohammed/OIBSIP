@@ -113,7 +113,7 @@ The test suite ([`tests/test_bmi.py`](./tests/test_bmi.py)) covers:
 
 ## Demo Video
 
-- **Task 2 Demo Video:** `[PLACEHOLDER — Add new Task 2 BMI Calculator demo video link here after recording]`
+- **Task 2 Demo Video:** [Watch Task 2 BMI Calculator Demo](https://drive.google.com/file/d/15s1PuYGI1CAT6z9wW9NXIKpD05bJWG8a/view?usp=sharing)
 
 ---
 
@@ -122,6 +122,12 @@ The test suite ([`tests/test_bmi.py`](./tests/test_bmi.py)) covers:
 - Uses a command-line interface (CLI) rather than a graphical UI.
 - Accepts metric units only (kilograms and metres).
 - Standard BMI does not account for muscle mass, bone density, age, sex, or body fat distribution.
+
+---
+
+## Conclusion
+
+This project successfully implements a clean, modular, standard-library-only BMI Calculator in Python with robust input validation, accurate two-decimal BMI computation, standard category classification, repeated calculation support, genuine screenshots, and automated `unittest` coverage.
 
 ---
 

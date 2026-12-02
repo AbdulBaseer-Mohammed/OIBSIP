@@ -16,7 +16,7 @@ For this project, I built a modular command-line **BMI (Body Mass Index) Calcula
 - Verified with 12 `unittest` cases covering example values, category boundaries (`18.49`, `18.5`, `24.9`, `25`, `29.9`, `30`), invalid inputs, and interactive session flows
 
 **GitHub Repository:** https://github.com/AbdulBaseer-Mohammed/OIBSIP/tree/main/Python-Task2-BMICalculator  
-**Demo Video:** `[Add your new Task 2 demo video link here before posting]`
+**Demo Video:** https://drive.google.com/file/d/15s1PuYGI1CAT6z9wW9NXIKpD05bJWG8a/view?usp=sharing
 
 Grateful to **@Oasis Infobyte** for the hands-on opportunity to strengthen my Python fundamentals!
 

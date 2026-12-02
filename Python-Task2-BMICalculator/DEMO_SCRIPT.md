@@ -1,5 +1,8 @@
 # Demo Video Script — Task 2: BMI Calculator
 
+**Demo Video Link:** https://drive.google.com/file/d/15s1PuYGI1CAT6z9wW9NXIKpD05bJWG8a/view?usp=sharing  
+*(Reminder: Ensure Google Drive sharing is set to **Anyone with the link – Viewer**.)*
+
 ## Title Card (First 2 Seconds: 0:00 – 0:02)
 
 Display a clean full-screen title card for the first **2 seconds**:
