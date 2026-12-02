@@ -1,0 +1,2 @@
+# No third-party packages are required for Task 3 — Random Password Generator.
+# This project uses the Python 3 standard library only (secrets, string, sys, typing, unittest).
