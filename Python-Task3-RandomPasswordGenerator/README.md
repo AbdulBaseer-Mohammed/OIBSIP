@@ -1,32 +1,44 @@
-# Oasis Infobyte — Python Programming Task 3: Random Password Generator (Beginner)
+# Random Password Generator — Oasis Infobyte Python Programming Task 3
 
+**Internship & Organization:** Oasis Infobyte — Python Programming Internship (Beginner Tier)  
 **Author:** Mohammed Abdul Baseer  
-**Track:** Python Programming Internship (Beginner Tier)  
-**Organization:** Oasis Infobyte  
-**GitHub:** [https://github.com/AbdulBaseer-Mohammed](https://github.com/AbdulBaseer-Mohammed)  
-**LinkedIn:** [https://www.linkedin.com/in/abdulbaseermohammed7/](https://www.linkedin.com/in/abdulbaseermohammed7/)  
-**Repository:** [https://github.com/AbdulBaseer-Mohammed/OIBSIP](https://github.com/AbdulBaseer-Mohammed/OIBSIP)
+**GitHub Profile:** [https://github.com/AbdulBaseer-Mohammed](https://github.com/AbdulBaseer-Mohammed)  
+**GitHub Repository:** [https://github.com/AbdulBaseer-Mohammed/OIBSIP](https://github.com/AbdulBaseer-Mohammed/OIBSIP)  
+**LinkedIn Profile:** [https://www.linkedin.com/in/abdulbaseermohammed7/](https://www.linkedin.com/in/abdulbaseermohammed7/)
 
 ---
 
 ## Project Objective
 
-Build a secure, modular, command-line **Random Password Generator** in Python using only the standard library. The application lets users customize password length and character categories (uppercase letters, lowercase letters, numbers, and special characters), guarantees inclusion of every selected category, validates all inputs with helpful error messages, supports repeated password generation, and never saves, logs, or transmits generated passwords.
+Build a secure, modular, command-line **Random Password Generator** in Python using only the standard library, allowing users to configure password length and character categories while guaranteeing input validation, category inclusion, and zero password persistence.
+
+---
+
+## Problem Statement
+
+Many weak or beginner password generators rely on Python's predictable `random` module, fail to validate invalid length or category selections, or omit selected character types from the final output. Users need a reliable CLI tool that generates strong, customizable passwords without storing or logging sensitive output.
+
+---
+
+## Proposed Solution
+
+Implement a modular Python CLI application (`Mohammed_Abdul_Baseer_Task3.py`) powered by Python's cryptographically secure `secrets` module (`secrets.choice` and `secrets.SystemRandom().shuffle`). The program:
+1. Prompts for four independent character categories (uppercase, lowercase, numbers, special characters) and ensures at least one is enabled.
+2. Validates that the requested length is a positive integer greater than or equal to the number of selected categories.
+3. Guarantees at least one character from every selected category is included before filling and shuffling the remaining positions.
+4. Supports repeated generation in memory without saving, logging, or transmitting passwords.
 
 ---
 
 ## Features
 
-- **Customizable Length:** Accepts any positive whole-number length `>=` the number of selected character categories.
-- **Character Category Selection:** Independent toggles for:
-  - Uppercase letters (`A-Z`)
-  - Lowercase letters (`a-z`)
-  - Numbers (`0-9`)
-  - Special characters (`string.punctuation`)
-- **Guaranteed Category Inclusion:** Ensures at least one character from every selected category appears in the generated password, then shuffles the characters.
-- **Input Validation & Error Handling:** Rejects empty input, non-integers, zero/negative lengths, lengths smaller than the selected category count, invalid yes/no responses, and selecting zero categories.
-- **Repeated Generation:** Allows generating multiple passwords in one session with clean exit.
-- **Zero Persistence:** Passwords exist only in memory and are never written to disk, logged, or transmitted.
+- User-selectable password length with strict validation (rejects empty, non-integer, zero, negative, and insufficient lengths)
+- Independent toggles for uppercase (`A-Z`), lowercase (`a-z`), numbers (`0-9`), and special characters (`string.punctuation`)
+- Guaranteed representation of every selected character category
+- Cryptographically secure randomness via `secrets` (instead of predictable `random` PRNG)
+- Graceful handling of invalid inputs and interrupts (`KeyboardInterrupt`, `EOFError`)
+- Repeated password generation in a single session
+- Zero persistence: passwords are never written to disk, logged, or transmitted
 
 ---
 
@@ -34,47 +46,103 @@ Build a secure, modular, command-line **Random Password Generator** in Python us
 
 - **Language:** Python 3 (verified on Python 3.12.10)
 - **Standard Library Modules:** `secrets`, `string`, `sys`, `typing`, `unittest`
-- **Third-Party Dependencies:** None (standard library only)
+- **Third-Party Packages:** None (standard library only)
 
 ---
 
-## Installation
+## Python Installation Requirements
+
+- **Python 3.10+** (verified on Python 3.12.10)
+- No external libraries required (see [`requirements.txt`](./requirements.txt))
+
+---
+
+## Installation Instructions
 
 1. Clone the repository:
    ```bash
    git clone https://github.com/AbdulBaseer-Mohammed/OIBSIP.git
    cd OIBSIP/Python-Task3-RandomPasswordGenerator
    ```
-2. Verify Python 3 is installed:
+2. Verify Python is installed:
    ```bash
    python --version
    ```
-3. No external packages need to be installed (see [`requirements.txt`](./requirements.txt)).
+3. *(Optional)* Review [`requirements.txt`](./requirements.txt) — no `pip install` step is needed.
 
 ---
 
-## Execution
+## How to Run the Application
 
-Run the interactive Random Password Generator:
 ```bash
 python Mohammed_Abdul_Baseer_Task3.py
 ```
 
 ---
 
-## Testing
+## Example Usage (Safe Sample Output)
 
-Run the `unittest` suite from the `Python-Task3-RandomPasswordGenerator` directory:
+```text
+================================================================
+  Oasis Infobyte | Python Programming - Task 3: Password Generator
+  Author: Mohammed Abdul Baseer
+================================================================
+Security Note: Passwords are generated in memory using Python's `secrets` module (CSPRNG) and are never saved, logged, or transmitted.
+================================================================
+
+Include uppercase letters (A-Z)? (y/n): y
+Include lowercase letters (a-z)? (y/n): y
+Include numbers (0-9)? (y/n): y
+Include special characters (!@#$...)? (y/n): y
+Enter desired password length (minimum 4): 16
+
+--- Generated Password ---
+Password : [REDACTED — 16-character password displayed in memory]
+Length   : 16
+Includes : Uppercase, Lowercase, Numbers, Special
+--------------------------
+
+Generate another password? (y/n): n
+
+Thank you for using the Random Password Generator. Goodbye!
+```
+
+---
+
+## Project Folder Structure
+
+```text
+Python-Task3-RandomPasswordGenerator/
+├── .gitignore
+├── DEMO_SCRIPT.md
+├── LINKEDIN_POST.md
+├── Mohammed_Abdul_Baseer_Task3.py
+├── README.md
+├── SUBMISSION_CHECKLIST.md
+├── TASK_CHECKLIST.md
+├── TESTING_REPORT.md
+├── requirements.txt
+├── screenshots/
+│   ├── 01_startup.png
+│   ├── 02_all_categories.png
+│   ├── 03_custom_categories_repeat.png
+│   └── 04_invalid_input_handling.png
+└── tests/
+    └── test_password_generator.py
+```
+
+---
+
+## Testing Details
+
+Run the `unittest` suite from `Python-Task3-RandomPasswordGenerator`:
 ```bash
 python -m unittest discover -s tests -v
 ```
 
-The test suite ([`tests/test_password_generator.py`](./tests/test_password_generator.py)) verifies:
-- Exact output length across multiple requested lengths (`4`, `8`, `12`, `24`)
-- Guaranteed inclusion of every selected category
-- Subsets of categories (e.g., uppercase + numbers only, special characters only)
-- Invalid length, zero-category, and yes/no validation
-- Interactive error recovery and repeated generation
+- **Test File:** [`tests/test_password_generator.py`](./tests/test_password_generator.py)
+- **Test Report:** [`TESTING_REPORT.md`](./TESTING_REPORT.md)
+- **Observed Result:** `Ran 8 tests in 0.001s — OK` (covers exact lengths, all/subset/single category inclusion, invalid length/category/yes-no validation, error recovery, and repeated generation).
 
 ---
 
@@ -92,18 +160,19 @@ The test suite ([`tests/test_password_generator.py`](./tests/test_password_gener
 
 ## Demo Video
 
-- **Task 3 Demo Video:** `[PLACEHOLDER — Add new Task 3 Random Password Generator demo video link here after recording]`
+- **Task 3 Demo Video:** [https://drive.google.com/file/d/1N13mWInaSQx-P4aq-vBqY_dT72fC9yUu/view?usp=sharing](https://drive.google.com/file/d/1N13mWInaSQx-P4aq-vBqY_dT72fC9yUu/view?usp=sharing)
+- *(Note: Ensure Google Drive sharing is set to **Anyone with the link – Viewer**.)*
 
 ---
 
 ## Security Note & Limitations
 
-- **Why `secrets` instead of `random`:** Python's standard `random` module uses the Mersenne Twister pseudo-random number generator (PRNG), which is deterministic and predictable if an attacker observes enough outputs — making `random` unsuitable for passwords or security tokens. This project uses Python's `secrets` module (`secrets.choice` and `secrets.SystemRandom().shuffle`), which draws from the operating system's cryptographically secure random number generator (CSPRNG).
-- **CLI Only:** Runs in the terminal without a graphical user interface or clipboard integration.
-- **No Password Storage:** By design, passwords are not saved, logged, or transmitted; users must copy the displayed password directly.
+- **`random` vs `secrets`:** Python's `random` module uses the Mersenne Twister PRNG, which is deterministic and not cryptographically secure. This project uses `secrets` (CSPRNG) instead.
+- **CLI Only:** Designed for terminal usage without a GUI or clipboard integration.
+- **No Storage:** Passwords are never saved, logged, or transmitted.
 
 ---
 
 ## Conclusion
 
-This project delivers a clean, modular, standard-library-only Random Password Generator that balances ease of use with strong cryptographic randomness (`secrets`), strict input validation, guaranteed character-category coverage, and automated `unittest` verification.
+This project fulfills Oasis Infobyte Python Programming Task 3 with a clean, modular, standard-library-only Random Password Generator backed by `secrets`, comprehensive input validation, genuine screenshots, and passing `unittest` coverage.

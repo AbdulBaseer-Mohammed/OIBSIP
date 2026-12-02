@@ -1,23 +1,30 @@
 # LinkedIn Post Draft — Task 3 (Do Not Publish Without Approval)
 
-> **Status:** Draft ready for your review. Do not publish without your explicit approval.
+> **Status:** Draft ready for your review. Do not publish automatically.
 
 ---
 
-Excited to share that I have completed **Task 3: Random Password Generator** as part of my Python Programming Internship at **@Oasis Infobyte**!
+I am excited to share that I have completed **Task 3: Random Password Generator** as part of my Python Programming Internship at **Oasis Infobyte**!
 
-For this project, I built a modular command-line **Random Password Generator** using Python's standard library, focusing on cryptographic randomness, strict input validation, and clean unit-tested code.
+**Project Objective:**  
+Build a secure, modular, command-line Random Password Generator in Python using only the standard library, with strict input validation and zero password persistence.
 
-**Key Highlights:**
+**Main Features:**
 - Customizable password length with independent toggles for uppercase letters, lowercase letters, numbers, and special characters
 - Guarantees at least one character from every selected category is included in the generated password
-- Uses Python's `secrets` module (CSPRNG) rather than the predictable `random` PRNG, and never saves, logs, or transmits passwords
-- Validates empty, non-integer, zero/negative, and insufficient-length inputs with helpful error messages and supports repeated generation
-- Verified with 8 automated `unittest` cases and genuine terminal execution screenshots
+- Validates empty, non-integer, zero/negative, and insufficient-length inputs with helpful error messages
+- Supports repeated password generation in one session with clean exit
+
+**Technologies Used:**  
+Python 3 (`secrets`, `string`, `sys`, `typing`, `unittest`) — standard library only.
+
+**What I Learned:**  
+- Why Python's `random` module (Mersenne Twister PRNG) is not suitable for security-sensitive outputs, and how to use `secrets` (CSPRNG) properly
+- Designing modular, testable CLI functions with dependency-injected I/O and automated `unittest` coverage
 
 **GitHub Repository:** https://github.com/AbdulBaseer-Mohammed/OIBSIP/tree/main/Python-Task3-RandomPasswordGenerator  
-**Demo Video:** `[Add your new Task 3 demo video link here before posting]`
+**Task 3 Demo Video:** https://drive.google.com/file/d/1N13mWInaSQx-P4aq-vBqY_dT72fC9yUu/view?usp=sharing
 
-Thank you to **@Oasis Infobyte** for the hands-on learning experience!
+Grateful to **Oasis Infobyte** for this hands-on internship experience!
 
-#oasisinfobyte #Python #PythonProgramming #PasswordGenerator #CyberSecurity #PythonDeveloper #Internship #LearningByDoing
+#OasisInfobyte #Python #PythonProgramming #RandomPasswordGenerator #PythonDeveloper #Internship

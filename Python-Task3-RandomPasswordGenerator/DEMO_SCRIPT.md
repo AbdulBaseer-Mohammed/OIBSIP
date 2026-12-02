@@ -1,7 +1,7 @@
 # Demo Video Script — Task 3: Random Password Generator
 
-**Demo Video Link:** `[PLACEHOLDER — Add your new Task 3 demo video link here after recording]`  
-*(Reminder: Set Google Drive sharing to **Anyone with the link – Viewer** and do not reuse Task 1 or Task 2 demo links.)*
+**Demo Video Link:** https://drive.google.com/file/d/1N13mWInaSQx-P4aq-vBqY_dT72fC9yUu/view?usp=sharing  
+*(Reminder: Set Google Drive sharing to **Anyone with the link – Viewer**.)*
 
 ---
 
@@ -11,7 +11,7 @@ Display a clean full-screen title card for the first **2 seconds**:
 
 > **Mohammed Abdul Baseer**  
 > **Oasis Infobyte**  
-> **Python Programming**  
+> **Python Programming Internship**  
 > **Task 3 – Random Password Generator**
 
 ---

@@ -1,14 +1,14 @@
-# Submission Checklist — Oasis Infobyte Task 3
+# Final Internship Submission Checklist — Task 3
 
-- [x] Code and tests implemented in `Python-Task3-RandomPasswordGenerator/` inside existing `OIBSIP` repository
-- [x] Task 1 (`Python-Task1-VoiceAssistant`) and Task 2 (`Python-Task2-BMICalculator`) preserved without modification
-- [x] Unit tests (`tests/test_password_generator.py`) executed and passing (8/8)
-- [x] Genuine screenshots captured in `screenshots/`
-- [x] Passwords are never saved, logged, or transmitted; `random` module security limitations documented
-- [x] `Python-Task3-RandomPasswordGenerator/` committed and pushed to `https://github.com/AbdulBaseer-Mohammed/OIBSIP`
-- [ ] **Record Demo Video:** Record a screen walkthrough following `DEMO_SCRIPT.md` (first 2 seconds showing title card: *Mohammed Abdul Baseer | Oasis Infobyte | Python Programming | Task 3 – Random Password Generator*)
-- [ ] **Google Drive Access:** Upload your Task 3 demo video to Google Drive and set sharing to **Anyone with the link – Viewer**
-- [ ] **Add Demo Link:** Replace the placeholder in `Python-Task3-RandomPasswordGenerator/README.md`, `DEMO_SCRIPT.md`, and `LINKEDIN_POST.md` with your new Task 3 demo video link (never reuse Task 1 or Task 2 links)
-- [ ] **Publish LinkedIn Post:** Review `LINKEDIN_POST.md` and publish on LinkedIn after your approval
-- [ ] **Peer Engagement:** Review and meaningfully comment on at least **two** other interns' demo videos
-- [ ] **Official Submission:** Submit Task 3 through the **official Oasis Infobyte submission form** with your GitHub repository link and new Task 3 demo video link
+- [x] Task 3 code verified. (`Mohammed_Abdul_Baseer_Task3.py` inspected and executed cleanly)
+- [x] Task 3 tests executed. (`python -m unittest discover -s Python-Task3-RandomPasswordGenerator/tests -v` — 8/8 passed)
+- [x] README completed. (`Python-Task3-RandomPasswordGenerator/README.md` updated with all required sections)
+- [x] Screenshots checked. (4 genuine screenshots in `Python-Task3-RandomPasswordGenerator/screenshots/`)
+- [x] Demo video link added. (`https://drive.google.com/file/d/1N13mWInaSQx-P4aq-vBqY_dT72fC9yUu/view?usp=sharing`)
+- [ ] Google Drive permissions verified. *(Set General access → Anyone with the link → Viewer)*
+- [x] LinkedIn post prepared. (`Python-Task3-RandomPasswordGenerator/LINKEDIN_POST.md` — pending your review & publication)
+- [x] Root README updated. (`README.md` updated with all three tasks, README links, and Task 3 demo link)
+- [x] All three task folders preserved. (`Python-Task1-VoiceAssistant/`, `Python-Task2-BMICalculator/`, `Python-Task3-RandomPasswordGenerator/`)
+- [ ] GitHub changes pushed successfully. *(Updated after push verification)*
+- [ ] Two peer project evaluations completed.
+- [ ] Official internship submission form completed.
