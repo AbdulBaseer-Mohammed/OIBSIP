@@ -1,0 +1,2 @@
+# No third-party packages are required for Task 2 — BMI Calculator.
+# This project uses the Python 3 standard library only (math, sys, typing, unittest).
