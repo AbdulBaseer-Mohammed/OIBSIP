@@ -2,6 +2,8 @@
 
 **Author:** Mohammed Abdul Baseer  
 **Track:** Python Programming Internship (Beginner Tier)  
+**Project Status:** Completed  
+**LinkedIn Post:** Published (`[PLACEHOLDER — Add exact Task 2 LinkedIn post URL here]`)  
 **Organization:** Oasis Infobyte  
 **GitHub:** [https://github.com/AbdulBaseer-Mohammed](https://github.com/AbdulBaseer-Mohammed)  
 **LinkedIn:** [https://www.linkedin.com/in/abdulbaseermohammed7/](https://www.linkedin.com/in/abdulbaseermohammed7/)  

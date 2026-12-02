@@ -1,6 +1,8 @@
 # Random Password Generator — Oasis Infobyte Python Programming Task 3
 
 **Internship & Organization:** Oasis Infobyte — Python Programming Internship (Beginner Tier)  
+**Project Status:** Completed  
+**LinkedIn Post:** Published (`[PLACEHOLDER — Add exact Task 3 LinkedIn post URL here]`)  
 **Author:** Mohammed Abdul Baseer  
 **GitHub Profile:** [https://github.com/AbdulBaseer-Mohammed](https://github.com/AbdulBaseer-Mohammed)  
 **GitHub Repository:** [https://github.com/AbdulBaseer-Mohammed/OIBSIP](https://github.com/AbdulBaseer-Mohammed/OIBSIP)  

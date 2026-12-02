@@ -3,6 +3,8 @@
 **Author:** Mohammed Abdul Baseer  
 **Organization:** Oasis Infobyte  
 **Internship Track:** Python Programming (Beginner Tier)  
+**Project Status:** Completed  
+**LinkedIn Post:** Published (`[PLACEHOLDER — Add exact Task 1 LinkedIn post URL here]`)  
 **GitHub Profile:** [https://github.com/AbdulBaseer-Mohammed](https://github.com/AbdulBaseer-Mohammed)  
 **LinkedIn Profile:** [https://www.linkedin.com/in/abdulbaseermohammed7/](https://www.linkedin.com/in/abdulbaseermohammed7/)  
 **GitHub Repository:** [https://github.com/AbdulBaseer-Mohammed/OIBSIP](https://github.com/AbdulBaseer-Mohammed/OIBSIP)  
